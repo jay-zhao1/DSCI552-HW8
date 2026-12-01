@@ -1,0 +1,31 @@
+{
+  "q1_runs": 30,
+  "q1_metric_rows": 240,
+  "q2_paired_trials": 50,
+  "q2_errors_per_method": 4500,
+  "all_training_folds_have_two_classes": true,
+  "all_final_pools_unique_900": true,
+  "paired_initial_pools_identical": true,
+  "csv_summaries_consistent": true,
+  "representative_metrics_consistent": true,
+  "final_paired_errors_identical": true,
+  "q2_trial_9_first_flat_batch_matches_seeded_draw": true,
+  "q2_solver_limit_fits_kkt_verified": 58,
+  "q2_max_verified_kkt_residual": 6.661338147750939e-16,
+  "report_pages": 10,
+  "executed_code_cells": 9,
+  "no_notebook_errors": true,
+  "notebook_run_logs_complete": true,
+  "pdf_primary_numbers_match_csv": true,
+  "all_folds_independently_reconstructed": true,
+  "original_files_hash_verified": true,
+  "q1_classwise_splits_verified": true,
+  "pdf_changed_pages_visually_reviewed": [
+    8,
+    9
+  ],
+  "pdf_other_pages_pixel_identical": true,
+  "q1_csvs_and_figures_match_original_hashes": true,
+  "passive_errors_match_original": true,
+  "readme_first_command_verified_in_clean_directory": true
+}

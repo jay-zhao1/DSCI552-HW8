@@ -1,0 +1,12 @@
+{
+  "q1_runs": 30,
+  "q1_metric_rows": 240,
+  "q2_paired_trials": 50,
+  "q2_errors_per_method": 4500,
+  "all_training_folds_have_two_classes": true,
+  "all_final_pools_unique_900": true,
+  "paired_initial_pools_identical": true,
+  "csv_summaries_consistent": true,
+  "representative_metrics_consistent": true,
+  "final_paired_errors_identical": true
+}

@@ -1,0 +1,7 @@
+run,seed,initial_draws,rejected_one_class,rejected_singleton,initial_class0,initial_class1,initial_pool_shared,final_unique_per_method
+1,58209,1,0,0,5,5,True,900
+2,58210,1,0,0,6,4,True,900
+3,58211,1,0,0,5,5,True,900
+4,58212,1,0,0,7,3,True,900
+5,58213,1,0,0,8,2,True,900
+6,58214,1,0,0,8,2,True,900

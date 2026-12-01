@@ -1,0 +1,13 @@
+run,method,pool_size,test_error,C,cv_rule,min_training_fold_class_count
+1,Active,10,0.13559322033898302,0.1,stratified,4
+1,Active,20,0.044491525423728806,1.0,stratified,7
+1,Active,30,0.02330508474576276,1.0,stratified,12
+1,Passive,10,0.13559322033898302,0.1,stratified,4
+1,Passive,20,0.13559322033898302,0.1,stratified,8
+1,Passive,30,0.03389830508474578,10.0,stratified,12
+2,Active,10,0.11228813559322037,10.0,small-minority-stratified,3
+2,Active,20,0.13771186440677963,0.1,stratified,6
+2,Active,30,0.01906779661016944,1.0,stratified,11
+2,Passive,10,0.11228813559322037,10.0,small-minority-stratified,3
+2,Passive,20,0.021186440677966156,10.0,stratified,7
+2,Passive,30,0.01906779661016944,1.0,stratified,10

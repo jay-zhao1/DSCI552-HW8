@@ -1,0 +1,102 @@
+Fit 10 pool 100 seconds 0.123
+Fit 20 pool 200 seconds 0.254
+Fit 30 pool 300 seconds 0.517
+Fit 40 pool 400 seconds 0.67
+Fit 50 pool 500 seconds 0.917
+Fit 60 pool 600 seconds 1.178
+Fit 70 pool 700 seconds 1.21
+Fit 80 pool 800 seconds 1.436
+Fit 90 pool 900 seconds 1.838
+Fit 100 pool 100 seconds 0.545
+Traceback (most recent call last):
+  File "<stdin>", line 13, in <module>
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/hw8.py", line 180, in q2_trial
+    model,C,rule,min_train=tune(a[idx],ya[idx],seed+size)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<stdin>", line 8, in diagnostic
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/hw8.py", line 71, in tune
+    search.fit(X,y)
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/model_selection/_search.py", line 1053, in fit
+    self._run_search(evaluate_candidates)
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/model_selection/_search.py", line 1612, in _run_search
+    evaluate_candidates(ParameterGrid(self.param_grid))
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/model_selection/_search.py", line 999, in evaluate_candidates
+    out = parallel(
+          ^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 2012, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1940, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/model_selection/_validation.py", line 833, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/svm/_classes.py", line 330, in fit
+    self.coef_, self.intercept_, n_iter_ = _fit_liblinear(
+                                           ^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/svm/_base.py", line 1258, in _fit_liblinear
+    warnings.warn(
+sklearn.exceptions.ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+Traceback (most recent call last):
+  File "<stdin>", line 13, in <module>
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/hw8.py", line 180, in q2_trial
+    model,C,rule,min_train=tune(a[idx],ya[idx],seed+size)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<stdin>", line 8, in diagnostic
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/hw8.py", line 71, in tune
+    search.fit(X,y)
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/model_selection/_search.py", line 1053, in fit
+    self._run_search(evaluate_candidates)
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/model_selection/_search.py", line 1612, in _run_search
+    evaluate_candidates(ParameterGrid(self.param_grid))
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/model_selection/_search.py", line 999, in evaluate_candidates
+    out = parallel(
+          ^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 2012, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/joblib/parallel.py", line 1940, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/model_selection/_validation.py", line 833, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/pipeline.py", line 621, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/svm/_classes.py", line 330, in fit
+    self.coef_, self.intercept_, n_iter_ = _fit_liblinear(
+                                           ^^^^^^^^^^^^^^^
+  File "/Users/a0000/Desktop/mac/usc/2026fall/ds552/hw8/.venv/lib/python3.12/site-packages/sklearn/svm/_base.py", line 1258, in _fit_liblinear
+    warnings.warn(
+sklearn.exceptions.ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.

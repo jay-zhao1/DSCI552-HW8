@@ -1,0 +1,2 @@
+run,seed,C_supervised,C_self_training,initial_labeled,pseudo_steps,kmeans_inertia,kmeans_class0,kmeans_class1,kmeans_vote0,kmeans_vote1,spectral_size0,spectral_size1,spectral_positive_fraction0,spectral_positive_fraction1,spectral_matching_agreement,spectral_flipped
+1,56209,1.0,10.0,228,228,185.35708567484497,0,1,0.0,1.0,114,342,0.9736842105263158,0.17251461988304093,1.0,True
